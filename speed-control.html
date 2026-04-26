@@ -115,12 +115,12 @@
         
         <div class="speed-control">
             <label for="speedSlider">🎛️ 移动速度控制</label>
-            <input type="range" id="speedSlider" min="30" max="300" value="200" step="20">
+            <input type="range" id="speedSlider" min="35" max="300" value="200" step="20">
             <div style="margin-top: 10px;">
                 当前速度: <span id="speedValue">200</span>毫秒
             </div>
             <div style="font-size: 12px; color: #666; margin-top: 5px;">
-                💡 提示: 30ms(最快) - 300ms(最慢)，数值越小速度越快
+                💡 提示: 35ms(最快) - 300ms(最慢)，数值越小速度越快
             </div>
         </div>
         
@@ -177,18 +177,18 @@
                     console.log(`🎛️ 速度已调整为: ${this.gameSpeed}ms`);
                     
                     // 添加速度等级提示
-                    let speedLevel = '';
-                    if (this.gameSpeed <= 50) {
-                        speedLevel = '⚡ 极速模式';
-                    } else if (this.gameSpeed <= 100) {
-                        speedLevel = '🏃 快速模式';
-                    } else if (this.gameSpeed <= 150) {
-                        speedLevel = '🚶 正常模式';
-                    } else if (this.gameSpeed <= 250) {
-                        speedLevel = '🐌 慢速模式';
-                    } else {
-                        speedLevel = '🐢 极慢模式';
-                    }
+                     let speedLevel = '';
+                     if (this.gameSpeed <= 55) {
+                         speedLevel = '⚡ 极速模式';
+                     } else if (this.gameSpeed <= 100) {
+                         speedLevel = '🏃 快速模式';
+                     } else if (this.gameSpeed <= 150) {
+                         speedLevel = '🚶 正常模式';
+                     } else if (this.gameSpeed <= 250) {
+                         speedLevel = '🐌 慢速模式';
+                     } else {
+                         speedLevel = '🐢 极慢模式';
+                     }
                     console.log(speedLevel);
                 });
                 
