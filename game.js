@@ -78,6 +78,7 @@ class SnakeGame {
         speedSlider.addEventListener('input', (e) => {
             this.gameSpeed = parseInt(e.target.value);
             speedValue.textContent = this.gameSpeed;
+            console.log(`🎛️ 速度已调整为: ${this.gameSpeed}ms`);
         });
     }
     
